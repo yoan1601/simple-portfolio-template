@@ -1,14 +1,15 @@
-// Contenu français : fait référence. Repris mot pour mot de contenu-fr-v1.md (validé le 24/11/2026),
+// Contenu français : fait référence. Repris mot pour mot de contenu-fr-v1.md (validé le 24/11/2026)
+// et de contenu-fr-v1.1.md (version transitoire validée le 19/12/2026, alignée sur le profil LinkedIn v3),
 // plus les textes d'interface de la maquette (proposition 5, acceptée le 25/11).
 // Les espaces insécables de la typographie française sont posées par getContent(), pas ici.
 
 export const fr = {
   meta: {
-    title: "Harena Juan Rabarijaona · L'IA pour les PME qui vendent sur Messenger et WhatsApp",
+    title: "Harena Juan Rabarijaona · Former votre équipe à l'IA, puis l'intégrer à son travail",
     description:
-      "Plus aucun client oublié dans vos messages. L'IA prépare et relance, votre équipe conclut. On part de vos vraies conversations, une étape à la fois.",
+      "Vos clients et vos chiffres ne se perdent plus entre les cahiers et les téléphones. Je forme votre équipe à l'IA sur ses vraies tâches, puis on met en place une première étape, mesurée.",
     ogLocale: "fr_FR",
-    ogImageAlt: "Harena Juan Rabarijaona. Plus aucun client oublié dans vos messages.",
+    ogImageAlt: "Harena Juan Rabarijaona. Vos clients et vos chiffres ne se perdent plus.",
   },
 
   // Textes d'interface : navigation, langue, boutons, signature.
@@ -50,8 +51,8 @@ export const fr = {
   // 1. Hero
   hero: {
     margin: ["AI Integration Lead", "Antananarivo"],
-    title: "Plus aucun client oublié dans vos messages.",
-    lead: "Pour les PME qui vendent sur Messenger et WhatsApp : l'IA prépare et relance, votre équipe conclut.",
+    title: "Vos clients et vos chiffres ne se perdent plus.",
+    lead: "Pour les PME malagasy où tout passe par des cahiers et des téléphones : je forme votre équipe à l'IA sur ses vraies tâches, puis on met en place une première étape, mesurée.",
     writeLink: "Ou écrivez-moi ce qui coince",
     note: "Premier échange de 30 minutes en visio. Aucun prix avant d'avoir vu vos données.",
   },
@@ -70,8 +71,8 @@ export const fr = {
         text: "Prix, stock, conditions : on ne peut pas automatiser ce qui n'est écrit nulle part.",
       },
       {
-        title: "Les réponses automatiques cassent dès que ça devient commercial.",
-        text: "Un mot-clé suffit pour donner les horaires. Pour conclure une vente, il faut autre chose.",
+        title: "Les chiffres passent d'un cahier à l'autre.",
+        text: "Du cahier à Excel, puis ailleurs encore. Chaque recopie prend du temps et ajoute des erreurs, et à la fin, plus personne ne sait quel chiffre croire.",
       },
       {
         title: "Le soir, c'est vous qui rattrapez.",
@@ -86,59 +87,60 @@ export const fr = {
 
   // 3. L'offre
   offer: {
-    margin: ["L'offre", "Étape 1 · 8 semaines"],
-    marginMobile: "L'offre · Étape 1",
+    margin: ["L'offre", "Former, puis installer"],
+    marginMobile: "L'offre · Former, puis installer",
     badge: "L'offre",
-    title: "Le Système Zéro Client Oublié",
-    subtitle: "8 semaines pour que chaque conversation ait un suivi, sans que votre équipe change d'outil.",
+    title: "On commence par votre équipe.",
+    subtitle:
+      "D'abord, votre équipe apprend à se servir de l'IA. Ensuite, on règle un seul problème, celui que vos chiffres désignent, et on mesure le résultat.",
     pillars: [
       {
-        title: "Le diagnostic sur vos vraies conversations.",
-        text: "Je lis vos échanges, vos cahiers et vos statistiques. On pose ensemble un point de départ chiffré : le délai de première réponse, et le nombre de conversations restées sans suite.",
+        title: "La formation, sur vos vraies tâches.",
+        text: "Votre équipe s'exerce sur des cas tirés de son propre métier. Elle repart avec des règles écrites sur ce qu'elle peut confier à l'IA. Vous repartez avec la carte des trois processus qui vous coûtent le plus de temps, et de ce qu'on peut installer pour chacun.",
       },
       {
-        title: "L'assistant dans Messenger ou WhatsApp.",
-        text: "Il répond aux questions courantes et prépare la commande. Quand il faut conclure, il passe la main à votre équipe.",
+        title: "Le diagnostic, sur vos cahiers et vos conversations.",
+        text: "Je lis vos conversations, vos cahiers et vos fichiers Excel. On pose ensemble un point de départ chiffré sur ce qui se perd et sur le temps que ça vous coûte.",
       },
       {
-        title: "Les relances.",
-        text: "Chaque conversation a un suivi. Une alerte vous prévient quand un client attend depuis 48 heures.",
+        title: "Une première étape, mesurée.",
+        text: "Un système à la fois, installé là où le diagnostic montre la plus grosse perte. À la fin, on mesure avec le même indicateur qu'au départ, et vous décidez de la suite.",
       },
     ],
-    includedTitle: "Inclus aussi",
+    includedTitle: "Exemple de première étape : le Système Zéro Client Oublié (8 semaines)",
     included: [
       {
-        title: "Le Grand Ménage",
-        text: "Les erreurs visibles tout de suite, comme deux messages d'accueil qui se contredisent ou des informations périmées, corrigées dès la première semaine.",
+        title: "L'assistant dans Messenger ou WhatsApp",
+        text: "Pour les entreprises qui vendent par messages. Il répond aux questions courantes et prépare la commande. Quand il faut conclure, il passe la main à votre équipe.",
+      },
+      {
+        title: "Les relances",
+        text: "Chaque conversation a un suivi. Une alerte vous prévient quand un client attend depuis 48 heures.",
       },
       {
         title: "La Liste du Matin",
         text: "Chaque matin, la liste des clients restés sans réponse, avant même que l'assistant soit en place.",
       },
       {
+        title: "Le Grand Ménage",
+        text: "Les erreurs visibles tout de suite, comme deux messages d'accueil qui se contredisent ou des informations périmées, corrigées dès la première semaine.",
+      },
+      {
         title: "Le Registre des Règles",
         text: "Vos prix et vos conditions, écrits noir sur blanc. Il vous appartient, même si vous arrêtez.",
-      },
-      {
-        title: "L'Atelier Équipe",
-        text: "Deux heures pour que votre équipe sache quand l'assistant répond et quand elle reprend la main.",
-      },
-      {
-        title: "Le Bilan du Vendredi",
-        text: "Chaque semaine, où en sont vos indicateurs.",
       },
     ],
     guarantee: {
       badge: "Garantie",
       title: "La garantie Point de départ",
-      text: "À la fin du diagnostic, on fixe ensemble un ou deux objectifs sur vos indicateurs. S'ils ne sont pas atteints à la fin des 8 semaines, je continue le suivi sans vous le facturer jusqu'à ce qu'ils le soient, pendant deux mois au plus.",
+      text: "À la fin du diagnostic, on fixe ensemble un ou deux objectifs sur vos indicateurs. S'ils ne sont pas atteints à la fin de la première étape, je continue le suivi sans vous le facturer jusqu'à ce qu'ils le soient, pendant deux mois au plus.",
       // Proposition 6 : conditions en liste numérotée, mots inchangés.
       conditionsLabel: "Deux conditions",
       conditions: [
         "Votre équipe applique les règles que nous avons écrites ensemble.",
         "J'ai toujours accès aux données.",
       ],
-      closing: "Vous ne vous engagez que sur cette première étape. Ensuite, vous décidez.",
+      closing: "Vous ne vous engagez que sur l'étape en cours. Ensuite, vous décidez.",
     },
   },
 
@@ -148,8 +150,8 @@ export const fr = {
     title: "Comment je travaille",
     steps: [
       {
-        title: "Un menu de pistes.",
-        text: "Après un premier échange, je vous envoie des pistes concrètes. Vous choisissez celles qui comptent pour vous.",
+        title: "On forme avant d'installer.",
+        text: "Une équipe qui sait se servir de l'IA sait aussi quand ne pas lui faire confiance. La formation passe donc avant tout le reste.",
       },
       {
         title: "Le diagnostic sur le réel.",
@@ -191,6 +193,10 @@ export const fr = {
         after: "Les règles sont écrites, l'équipe et l'assistant appliquent les mêmes",
       },
       {
+        before: "Les chiffres sont recopiés de cahier en cahier, et personne ne sait lequel croire",
+        after: "Les chiffres sont saisis une seule fois, et tout le monde lit les mêmes",
+      },
+      {
         before: "Des heures de délai aux heures de pointe",
         after: "Une première réponse rapide et juste, puis l'humain conclut",
       },
@@ -230,6 +236,18 @@ export const fr = {
         text: "30 chefs d'entreprise, pour la plupart non techniques. En binôme, ils ont construit 15 agents IA en une heure.",
       },
       {
+        tag: "Jeune Patronat de Madagascar, décembre 2026",
+        tagStyle: "note",
+        title: "Atelier d'initiation à l'IA pour dirigeants",
+        text: "Une matinée sur des cas d'entreprise. L'exercice que les participants ont retenu : classer en vert, orange ou rouge ce qu'on peut confier à l'IA.",
+      },
+      {
+        tag: "RISE 30 Challenge, décembre 2026",
+        tagStyle: "note",
+        title: "Atelier « Vendre avec WhatsApp Business et l'IA »",
+        text: "Une matinée avec de jeunes entrepreneurs, sur leur téléphone. Les participants sont repartis avec leur boutique WhatsApp en place et une description de profil écrite avec l'IA. Entendu à la fin : « Il y a des gens qui répondent presque instantanément sur WhatsApp, donc en fait ils utilisaient ça. Maintenant je peux le faire aussi. »",
+      },
+      {
         tag: "IndabaX Madagascar 2026",
         tagStyle: "note",
         title: "Conférence à IndabaX Madagascar 2026",
@@ -238,7 +256,7 @@ export const fr = {
       {
         tag: "En phase de test",
         tagStyle: "badge",
-        title: "Chez un éditeur de logiciels de gestion",
+        title: "Chez un éditeur de logiciels",
         text: "L'IA pour la paie et la lecture de factures. La règle : un humain valide chaque résultat.",
       },
     ],
@@ -250,8 +268,12 @@ export const fr = {
     title: "Autres façons de travailler ensemble",
     items: [
       {
-        title: "Ateliers et formations IA pour dirigeants.",
-        text: "Pour les réseaux de dirigeants et les cabinets de formation. Les participants travaillent sur leurs propres cas.",
+        title: "Ateliers IA pour les réseaux de dirigeants.",
+        text: "Pour les associations de dirigeants et les cabinets de formation. Les participants travaillent sur des cas de leur métier.",
+      },
+      {
+        title: "Accompagnement individuel.",
+        text: "Pour un dirigeant ou un cadre qui veut avancer de son côté : huit séances de deux heures, une par semaine, le soir ou le samedi. Vous construisez vous-même vos assistants et vos automatisations, sur vos cas.",
       },
       {
         title: "Expertise IA en sous-traitance.",
@@ -282,7 +304,7 @@ export const fr = {
       {
         question: "Combien ça coûte ?",
         answer:
-          "Je ne donne pas de prix avant d'avoir vu vos données. Le coût comprend une mise en place et un suivi mensuel, chiffrés étape par étape, et vous ne vous engagez que sur la première.",
+          "Je ne donne pas de prix avant d'avoir vu vos données. Chaque étape est chiffrée à part : la formation, puis la mise en place et son suivi mensuel. Vous ne vous engagez que sur la première.",
       },
       {
         question: "L'IA va-t-elle répondre n'importe quoi à mes clients ?",
@@ -299,11 +321,12 @@ export const fr = {
       },
       {
         question: "Faut-il changer d'outil ?",
-        answer: "Non. Votre équipe reste dans Messenger et WhatsApp.",
+        answer: "Non. On part de ce que votre équipe utilise déjà, cahiers et messages compris.",
       },
       {
         question: "Je n'ai pas le temps de m'en occuper.",
-        answer: "Le diagnostic prend quelques heures avec les bonnes personnes. Ensuite, c'est moi qui construis.",
+        answer:
+          "La formation tient en demi-journées, et le diagnostic prend quelques heures avec les bonnes personnes. Ensuite, c'est moi qui construis.",
       },
     ],
   },
@@ -314,7 +337,7 @@ export const fr = {
     title: "Qui suis-je",
     photoAlt: "Portrait de Harena Juan Rabarijaona",
     photoCaption: "Antananarivo",
-    text: "Harena Juan Rabarijaona, à Antananarivo. J'intègre l'IA dans le travail réel des entreprises, là où l'équipe perd du temps et où les erreurs coûtent cher. Je suis aussi AI Integration Lead chez un éditeur de logiciels de gestion, où je travaille sur la paie et la lecture de factures. Membre le plus remarquable de la JCI Madagascar en 2026, je préside la JCI Iarivo en 2027.",
+    text: "Harena Juan Rabarijaona, à Antananarivo. Je forme les équipes à l'IA, puis je l'intègre à leur travail réel, là où elles perdent du temps et où les erreurs coûtent cher. Je suis aussi AI Integration Lead chez un éditeur de logiciels, où je travaille sur la paie et la lecture de factures. Membre le plus remarquable de la JCI Madagascar en 2026, je préside la JCI Iarivo en 2027.",
     facts: [
       { label: "Rôle", value: "AI Integration Lead" },
       { label: "JCI Madagascar, 2026", value: "Membre le plus remarquable" },

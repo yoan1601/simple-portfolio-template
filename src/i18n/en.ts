@@ -1,14 +1,15 @@
-// Contenu anglais : repris de contenu-en-v1.md (validé le 24/11/2026). Même forme que fr.ts (vérifiée par le typage).
+// Contenu anglais : repris de contenu-en-v1.md (validé le 24/11/2026) et de contenu-en-v1.1.md (version transitoire
+// du 19/12/2026). Même forme que fr.ts (vérifiée par le typage).
 // Textes d'interface EN (proposition 5) rédigés par Claude le 25/11, à relire par Harena.
 import type { Content } from "./fr";
 
 export const en: Content = {
   meta: {
-    title: "Harena Juan Rabarijaona · AI for businesses that sell on Messenger and WhatsApp",
+    title: "Harena Juan Rabarijaona · Train your team on AI, then build it into their work",
     description:
-      "No customer left unanswered in your messages. The AI prepares and follows up, your team closes. We start from your real conversations, one step at a time.",
+      "Your customers and your numbers stop getting lost between notebooks and phones. I train your team on AI using their real tasks, then we put a first, measured step in place.",
     ogLocale: "en_GB",
-    ogImageAlt: "Harena Juan Rabarijaona. No customer left unanswered in your messages.",
+    ogImageAlt: "Harena Juan Rabarijaona. Stop losing customers and numbers.",
   },
 
   ui: {
@@ -48,8 +49,8 @@ export const en: Content = {
   // 1. Hero
   hero: {
     margin: ["AI Integration Lead", "Antananarivo, Madagascar"],
-    title: "No customer left unanswered in your messages.",
-    lead: "For businesses that sell on Messenger and WhatsApp: the AI prepares and follows up, your team closes the sale.",
+    title: "Stop losing customers and numbers.",
+    lead: "For Malagasy businesses where everything runs through notebooks and phones: I train your team on AI using their real tasks, then we put a first, measured step in place.",
     writeLink: "Or tell me what's stuck",
     note: "A 30-minute video call to start. No price until I have seen your data.",
   },
@@ -68,8 +69,8 @@ export const en: Content = {
         text: "Prices, stock, terms: you cannot automate what is written down nowhere.",
       },
       {
-        title: "Auto-replies break as soon as the conversation turns into a sale.",
-        text: "A keyword is enough to share opening hours. Closing a sale takes more than that.",
+        title: "Numbers get copied from one notebook to the next.",
+        text: "From the notebook to Excel, then somewhere else again. Every copy takes time and adds errors, and in the end nobody knows which number to trust.",
       },
       {
         title: "In the evening, the owner catches up.",
@@ -84,55 +85,56 @@ export const en: Content = {
 
   // 3. The offer
   offer: {
-    margin: ["The offer", "Step 1 · 8 weeks"],
-    marginMobile: "The offer · Step 1",
+    margin: ["The offer", "Train, then build"],
+    marginMobile: "The offer · Train, then build",
     badge: "The offer",
-    title: "The Zero Lost Customer System",
-    subtitle: "8 weeks to give every conversation a follow-up, without your team switching tools.",
+    title: "We start with your team.",
+    subtitle:
+      "First, your team learns to use AI. Then we fix one problem, the one your numbers point to, and we measure the result.",
     pillars: [
       {
-        title: "A diagnostic on your real conversations.",
-        text: "I read your messages, your notebooks and your statistics. Together we set a measured baseline: time to first reply, and the number of conversations left without a follow-up.",
+        title: "Training on your real tasks.",
+        text: "Your team practises on cases drawn from its own line of work. It leaves with written rules on what it can hand over to AI. You leave with a map of the three processes that cost you the most time, and what can be set up for each.",
       },
       {
-        title: "The assistant inside Messenger or WhatsApp.",
-        text: "It answers common questions and prepares the order. When it is time to close, it hands over to your team.",
+        title: "A diagnostic of your notebooks and conversations.",
+        text: "I read your conversations, your notebooks and your Excel files. Together we set a measured baseline on what gets lost and how much time it costs you.",
       },
       {
-        title: "Follow-ups.",
-        text: "Every conversation has a follow-up. An alert tells you when a customer has been waiting for 48 hours.",
+        title: "A first step, measured.",
+        text: "One system at a time, set up where the diagnostic shows the biggest loss. At the end, we measure with the same indicator as at the start, and you decide what comes next.",
       },
     ],
-    includedTitle: "Also included",
+    includedTitle: "Example of a first step: the Zero Lost Customer System (8 weeks)",
     included: [
       {
-        title: "The Clean Sweep",
-        text: "The mistakes customers can see right away, such as two welcome messages that contradict each other or outdated information, fixed in the first week.",
+        title: "The assistant inside Messenger or WhatsApp",
+        text: "For businesses that sell through messages. It answers common questions and prepares the order. When it is time to close, it hands over to your team.",
+      },
+      {
+        title: "Follow-ups",
+        text: "Every conversation has a follow-up. An alert tells you when a customer has been waiting for 48 hours.",
       },
       {
         title: "The Morning List",
         text: "Every morning, the list of customers still waiting for an answer, even before the assistant is live.",
       },
       {
+        title: "The Clean Sweep",
+        text: "The mistakes customers can see right away, such as two welcome messages that contradict each other or outdated information, fixed in the first week.",
+      },
+      {
         title: "The Rules Register",
         text: "Your prices and terms, in writing. It belongs to you, even if you stop.",
-      },
-      {
-        title: "The Team Workshop",
-        text: "Two hours so your team knows when the assistant answers and when they take over.",
-      },
-      {
-        title: "The Friday Review",
-        text: "Every week, where your indicators stand.",
       },
     ],
     guarantee: {
       badge: "Guarantee",
       title: "The Baseline Guarantee",
-      text: "At the end of the diagnostic, we set one or two targets on your indicators together. If they are not met at the end of the 8 weeks, I keep running the follow-up without charging you until they are, for up to two months.",
+      text: "At the end of the diagnostic, we set one or two targets on your indicators together. If they are not met at the end of the first step, I keep running the follow-up without charging you until they are, for up to two months.",
       conditionsLabel: "Two conditions",
       conditions: ["Your team applies the rules we wrote together.", "I keep access to the data."],
-      closing: "You only commit to this first step. After that, you decide.",
+      closing: "You only commit to the current step. After that, you decide.",
     },
   },
 
@@ -142,8 +144,8 @@ export const en: Content = {
     title: "How I work",
     steps: [
       {
-        title: "A menu of options.",
-        text: "After a first conversation, I send you concrete options. You pick the ones that matter to you.",
+        title: "We train before we build.",
+        text: "A team that knows how to use AI also knows when not to trust it. That is why training comes first.",
       },
       {
         title: "A diagnostic on what actually happens.",
@@ -184,6 +186,10 @@ export const en: Content = {
         after: "The rules are written, the team and the assistant apply the same ones",
       },
       {
+        before: "Numbers are copied from notebook to notebook, and nobody knows which one to trust",
+        after: "Numbers are entered once, and everyone reads the same ones",
+      },
+      {
         before: "Hours of delay at peak times",
         after: "A fast, accurate first reply, then a person closes",
       },
@@ -222,6 +228,18 @@ export const en: Content = {
         text: "30 business owners, most of them non-technical. Working in pairs, they built 15 AI agents in one hour.",
       },
       {
+        tag: "Jeune Patronat de Madagascar, December 2026",
+        tagStyle: "note",
+        title: "AI introduction workshop for business leaders",
+        text: "A morning of hands-on business cases. The exercise participants remembered: sorting into green, orange or red what they can hand over to AI.",
+      },
+      {
+        tag: "RISE 30 Challenge, December 2026",
+        tagStyle: "note",
+        title: "Workshop “Selling with WhatsApp Business and AI”",
+        text: "A morning with young entrepreneurs, on their phones. Participants left with their WhatsApp shop set up and a profile description written with AI. Heard at the end: “There are people who reply almost instantly on WhatsApp, so they were actually using this. Now I can do it too.”",
+      },
+      {
         tag: "IndabaX Madagascar 2026",
         tagStyle: "note",
         title: "Talk at IndabaX Madagascar 2026",
@@ -230,7 +248,7 @@ export const en: Content = {
       {
         tag: "In testing",
         tagStyle: "badge",
-        title: "At a business software publisher",
+        title: "At a software publisher",
         text: "AI for payroll and invoice reading. The rule: a person validates every result.",
       },
     ],
@@ -242,8 +260,12 @@ export const en: Content = {
     title: "Other ways to work together",
     items: [
       {
-        title: "AI workshops and training for business leaders.",
-        text: "For business networks and training firms. Participants work on their own cases.",
+        title: "AI workshops for business networks.",
+        text: "For business associations and training firms. Participants work on cases from their own line of work.",
+      },
+      {
+        title: "One-to-one coaching.",
+        text: "For a business leader or manager who wants to move ahead on their own: eight two-hour sessions, one a week, in the evening or on Saturday. You build your own assistants and automations, on your own cases.",
       },
       {
         title: "AI expertise as a subcontractor.",
@@ -274,7 +296,7 @@ export const en: Content = {
       {
         question: "How much does it cost?",
         answer:
-          "I don't give a price before seeing your data. The cost covers a setup and a monthly follow-up, priced step by step, and you only commit to the first step.",
+          "I don't give a price before seeing your data. Each step is priced separately: the training, then the setup and its monthly follow-up. You only commit to the first one.",
       },
       {
         question: "Will the AI say anything to my customers?",
@@ -291,11 +313,12 @@ export const en: Content = {
       },
       {
         question: "Do we need to change tools?",
-        answer: "No. Your team stays in Messenger and WhatsApp.",
+        answer: "No. We start from what your team already uses, notebooks and messages included.",
       },
       {
         question: "I don't have time to manage this.",
-        answer: "The diagnostic takes a few hours with the right people. After that, I do the building.",
+        answer:
+          "The training runs in half-days, and the diagnostic takes a few hours with the right people. After that, I do the building.",
       },
     ],
   },
@@ -306,7 +329,7 @@ export const en: Content = {
     title: "About me",
     photoAlt: "Portrait of Harena Juan Rabarijaona",
     photoCaption: "Antananarivo",
-    text: "Harena Juan Rabarijaona, based in Antananarivo, Madagascar. I integrate AI into the way businesses actually run, where the team loses time and where mistakes are expensive. I am also AI Integration Lead at a business software publisher, working on payroll and invoice reading. Named Most Outstanding Member of JCI Madagascar in 2026, I will lead JCI Iarivo as President in 2027.",
+    text: "Harena Juan Rabarijaona, based in Antananarivo, Madagascar. I train teams on AI, then build it into the way they actually work, where they lose time and where mistakes are expensive. I am also AI Integration Lead at a software publisher, working on payroll and invoice reading. Named Most Outstanding Member of JCI Madagascar in 2026, I will lead JCI Iarivo as President in 2027.",
     facts: [
       { label: "Role", value: "AI Integration Lead" },
       { label: "JCI Madagascar, 2026", value: "Most Outstanding Member" },

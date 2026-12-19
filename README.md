@@ -1,6 +1,7 @@
 # harena.systems
 
-Page d'accueil de Harena Juan Rabarijaona : l'IA pour les PME qui vendent sur Messenger et WhatsApp.
+Page d'accueil de Harena Juan Rabarijaona : former les équipes des PME malagasy à l'IA, puis l'intégrer à leur travail
+(version transitoire du 19/12/2026, refonte prévue en janvier 2027).
 Site statique en [Astro](https://astro.build), français à la racine (`/`), anglais sous `/en/`, déployé sur Vercel.
 
 ## Lancer en local
